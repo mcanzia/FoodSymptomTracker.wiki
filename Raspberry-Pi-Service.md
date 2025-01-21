@@ -1,0 +1,1 @@
+sudo systemctl start actions.runner.mcanzia-FoodSymptomTracker.raspberrypi.service
